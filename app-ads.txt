@@ -1,0 +1,3 @@
+# Da pubblicare alla radice del sito pubblico dello sviluppatore
+# (https://<dominio>/app-ads.txt), non dal repo privato del gioco.
+google.com, pub-1822610862404165, DIRECT, f08c47fec0942fa0
